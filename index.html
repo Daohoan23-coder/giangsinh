@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Món quà Giáng sinh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <section id="lock" class="screen active">
+    <div class="lights" id="lights" aria-hidden="true"></div>
+    <div class="frames"><div class="frame" id="f1"></div><div class="frame" id="f2"></div></div>
+    <h1>Nhập mật mã của chúng ta</h1>
+    <p class="hint" id="hint"></p>
+    <div class="keys" id="keys"></div>
+  </section>
+
+  <section id="gifts" class="screen">
+    <h2>Mở khóa thành công!</h2>
+    <p>Ba món quà đang chờ bạn</p>
+    <div class="boxes">
+      <button class="box" data-go="tree"><i></i>Quà số 1</button>
+      <button class="box" data-go="music"><i></i>Quà số 2</button>
+      <button class="box" data-go="letter"><i></i>Quà số 3</button>
+    </div>
+  </section>
+
+  <section id="tree" class="screen">
+    <h2>Những điều em thích nhất</h2>
+    <p>Chạm vào quả châu để đọc</p>
+    <div class="tree" id="treeBox">
+      <svg viewBox="0 0 300 360" aria-hidden="true">
+        <defs>
+          <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aad6d"/><stop offset="1" stop-color="#0c4a30"/></linearGradient>
+          <linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#4a2a14"/><stop offset=".5" stop-color="#7a4a26"/><stop offset="1" stop-color="#3d210f"/></linearGradient>
+        </defs>
+        <ellipse cx="150" cy="342" rx="138" ry="15" fill="#eef4fb"/>
+        <rect x="136" y="296" width="28" height="44" rx="3" fill="url(#tr)"/>
+        <path fill="url(#gr)" d="M150 150C135 200 80 250 30 300Q55 322 85 306Q112 326 150 308Q188 326 215 306Q245 322 270 300C220 250 165 200 150 150Z"/>
+        <path fill="url(#gr)" d="M150 90C138 130 100 170 65 215Q85 232 108 220Q128 236 150 222Q172 236 192 220Q215 232 235 215C200 170 162 130 150 90Z"/>
+        <path fill="url(#gr)" d="M150 40C142 70 118 100 95 130Q112 142 128 134Q140 146 150 136Q160 146 172 134Q188 142 205 130C182 100 158 70 150 40Z"/>
+        <g fill="none" stroke="#f0c35a" stroke-width="3.5" stroke-linecap="round" stroke-dasharray=".1 7">
+          <path d="M70 268Q150 306 230 268"/><path d="M92 190Q150 222 208 190"/><path d="M112 112Q150 134 188 112"/>
+        </g>
+        <g id="bulbs"></g>
+        <polygon class="star" fill="#ffd34d" points="150,14 154.7,27.5 169,27.8 157.6,36.5 161.8,50.2 150,42 138.2,50.2 142.4,36.5 131,27.8 145.3,27.5"/>
+        <rect x="60" y="316" width="38" height="26" rx="2" fill="#c0272d"/><rect x="76" y="316" width="6" height="26" fill="#f0c35a"/>
+        <rect x="198" y="322" width="32" height="20" rx="2" fill="#f4ead8"/><rect x="211" y="322" width="6" height="20" fill="#c0272d"/>
+      </svg>
+    </div>
+    <div class="note" id="note" aria-live="polite">Chọn một quả châu nhé 🎄</div>
+    <button class="back" data-go="gifts">← Quay lại</button>
+  </section>
+
+  <section id="music" class="screen">
+    <h2>Playlist dành cho em</h2>
+    <div class="deck">
+      <div class="disc" id="disc"><span>🎄</span></div>
+      <div class="arm"></div>
+    </div>
+    <div class="eq" id="eq" aria-hidden="true"></div>
+    <div class="yt" id="ytBox"><div id="yt"></div></div>
+    <p class="cap" id="cap"></p>
+    <div class="tracks" id="tracks"></div>
+    <div class="ctl">
+      <button class="play" id="prev" aria-label="Bài trước">⏮</button>
+      <button class="play" id="play">▶ Phát nhạc</button>
+      <button class="play" id="next" aria-label="Bài sau">⏭</button>
+    </div>
+    <button class="back" data-go="gifts">← Quay lại</button>
+  </section>
+
+  <section id="letter" class="screen">
+    <article class="paper">
+      <h2>Lá thư từ trái tim</h2>
+      <p id="text"></p>
+      <p class="sign" id="sign"></p>
+    </article>
+    <button class="back" data-go="gifts">← Quay lại</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
