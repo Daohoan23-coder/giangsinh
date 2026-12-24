@@ -4,14 +4,14 @@ const CONFIG = {
   hint: "Gợi ý: ngày Giáng sinh (ngày + tháng)",
   photos: ["assets/anh1.jpg", "assets/anh2.jpg"], // 2 ảnh ở màn hình khóa
   favorites: [                                   // lời nhắn trên cây thông (tối đa 8)
-    "Cà phê buổi sáng cùng nhau ☕",
+    "yeuu Nhi",
     "Tiếng cười của em 😊",
-    "Những cuối tuần chẳng làm gì cả",
-    "Bài hát mình từng nghe chung 🎵",
-    "Cái nắm tay khi trời lạnh 🧤",
-    "Bữa tối mình nấu cùng nhau 🍲",
-    "Những tin nhắn chúc ngủ ngon 🌙",
-    "Chuyến đi mình hẹn nhau năm sau ✈"
+    "Thích những lúc em dận dỗi",
+    "Thích em chúc anh ngủ mỗi đêm",
+    "Thích cách mà em dỗi dành",
+    "yeuu mỗi Nhi",
+    "Không yeuu ai ngoài Nhi",
+    "hehehehehe"
   ],
   tracks: [                                      // playlist: file mp3 tùy chọn, không có thì phát giai điệu Noel
     { title: "Chẳng giống Giáng sinh x Chờ chút", note: "Bài hát của mình mùa Noel này", video: "assets/song1.mp4", file: "assets/song1.mp3" },
