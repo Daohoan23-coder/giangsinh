@@ -1,0 +1,4 @@
+Bỏ file vào thư mục này:
+- anh1.jpg, anh2.jpg : 2 ảnh hiện ở màn hình khóa
+- song1.mp3, song2.mp3, song3.mp3 : bài hát cho 3 bài trong playlist
+  (không có file thì tự phát giai điệu Noel mặc định)
